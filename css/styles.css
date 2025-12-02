@@ -521,9 +521,8 @@ p {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, #2c3e50 0%, #1a1f2e 50%, #0f1219 100%);
-    background-size: cover;
-    background-position: center;
+    object-fit: cover;
+    object-position: center;
 }
 
 .hero-overlay {
@@ -722,6 +721,18 @@ p {
     overflow: hidden;
 }
 
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform var(--transition-slow);
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
 .service-image-placeholder {
     width: 100%;
     height: 100%;
@@ -871,6 +882,13 @@ p {
     overflow: hidden;
 }
 
+.vision-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
 .vision-image-placeholder {
     width: 100%;
     height: 100%;
@@ -980,6 +998,18 @@ p {
     position: relative;
     overflow: hidden;
     min-height: 200px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform var(--transition-slow);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
 }
 
 .gallery-item--large {
