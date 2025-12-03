@@ -358,6 +358,28 @@
     }
 
     // ============================================
+    // Image Loading States
+    // ============================================
+    function initImageLoading() {
+        const images = document.querySelectorAll('.service-image img, .gallery-item img, .vision-image img');
+
+        images.forEach(img => {
+            // If already loaded (cached), add class immediately
+            if (img.complete && img.naturalHeight !== 0) {
+                img.classList.add('loaded');
+            } else {
+                img.addEventListener('load', () => {
+                    img.classList.add('loaded');
+                });
+                // Handle error case - still show something
+                img.addEventListener('error', () => {
+                    img.classList.add('loaded');
+                });
+            }
+        });
+    }
+
+    // ============================================
     // Initialize Staggered Animations for Service Cards
     // ============================================
     function initStaggeredAnimations() {
@@ -509,6 +531,7 @@
             setLanguage(currentLang);
             initEventListeners();
             initStaggeredAnimations();
+            initImageLoading();
 
             // Initial calls
             handleHeaderScroll();

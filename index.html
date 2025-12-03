@@ -5,12 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Maison de Boni - Baby Spa & Wellness Center. Aty ku relaksi, zhvillimi dhe kujdesi i dedikuar për fëmijët bashkohen në një përvojë të veçantë luksi.">
     <meta name="keywords" content="baby spa, wellness, hydrotherapy, baby massage, swimming courses, Tirana, Albania">
-    <title>Maison de Boni | Baby Spa & Wellness Center</title>
+    <title>Maison de Boni | Baby Spa & Wellness Center - Tirana</title>
 
-    <!-- Fonts -->
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%231a1f2e' width='100' height='100' rx='12'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='55' font-weight='300' fill='%23c9a96e' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%231a1f2e' width='180' height='180' rx='20'/%3E%3Ctext x='90' y='120' font-family='Georgia,serif' font-size='100' font-weight='300' fill='%23c9a96e' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Maison de Boni | Baby Spa & Wellness Center">
+    <meta property="og:description" content="Aty ku relaksi, zhvillimi dhe kujdesi i dedikuar për fëmijët bashkohen në një përvojë të veçantë luksi.">
+    <meta property="og:image" content="images/IMG-20251202-WA0044.jpg">
+    <meta property="og:locale" content="sq_AL">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Maison de Boni | Baby Spa & Wellness Center">
+    <meta name="twitter:description" content="Aty ku relaksi, zhvillimi dhe kujdesi i dedikuar për fëmijët bashkohen në një përvojë të veçantë luksi.">
+    <meta name="twitter:image" content="images/IMG-20251202-WA0044.jpg">
+
+    <!-- Structured Data / SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HealthAndBeautyBusiness",
+        "name": "Maison de Boni",
+        "description": "Baby Spa & Wellness Center - Aty ku relaksi, zhvillimi dhe kujdesi i dedikuar për fëmijët bashkohen në një përvojë të veçantë luksi.",
+        "image": "images/IMG-20251202-WA0044.jpg",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Tirana",
+            "addressCountry": "AL"
+        },
+        "priceRange": "$$",
+        "servesCuisine": "",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Shërbimet",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hidroterapi"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kurse Noti"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Masazh për Fëmijë & Të Rritur"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sete Fotografike"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fizioterapi"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sensory Room"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "VIP Room"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Organizim Eventesh"}}
+            ]
+        }
+    }
+    </script>
+
+    <!-- Preload Critical Assets -->
+    <link rel="preload" href="images/IMG-20251202-WA0044.jpg" as="image" fetchpriority="high">
+    <link rel="preload" href="css/styles.css" as="style">
+
+    <!-- Fonts (reduced weights for performance) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css">
@@ -75,7 +129,7 @@
         <section class="hero" id="home">
             <div class="hero-background">
                 <div class="hero-overlay"></div>
-                <img src="images/IMG-20251202-WA0044.jpg" alt="Baby relaxing at Maison de Boni spa" class="hero-image">
+                <img src="images/IMG-20251202-WA0044.jpg" alt="Baby relaxing at Maison de Boni spa" class="hero-image" width="937" height="532" fetchpriority="high" decoding="async">
             </div>
             <div class="hero-content">
                 <span class="hero-subtitle" data-sq="Baby Spa & Wellness Center" data-en="Baby Spa & Wellness Center">Baby Spa & Wellness Center</span>
@@ -113,7 +167,7 @@
                     <!-- Service 1: Hydrotherapy -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0046.jpg" alt="Baby hydrotherapy session" loading="lazy">
+                            <img src="images/IMG-20251202-WA0046.jpg" alt="Baby hydrotherapy session" loading="lazy" decoding="async" width="1161" height="846">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Hidroterapi" data-en="Hydrotherapy">Hidroterapi</h3>
@@ -125,7 +179,7 @@
                     <!-- Service 2: Swimming Courses -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0047.jpg" alt="Baby swimming course" loading="lazy">
+                            <img src="images/IMG-20251202-WA0047.jpg" alt="Baby swimming course" loading="lazy" decoding="async" width="926" height="600">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Kurse Noti" data-en="Swimming Courses">Kurse Noti</h3>
@@ -137,7 +191,7 @@
                     <!-- Service 3: Massage -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0039.jpg" alt="Baby massage therapy" loading="lazy">
+                            <img src="images/IMG-20251202-WA0039.jpg" alt="Baby massage therapy" loading="lazy" decoding="async" width="1600" height="1137">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Masazh për Fëmijë & Të Rritur" data-en="Massage for Children & Adults">Masazh për Fëmijë & Të Rritur</h3>
@@ -149,7 +203,7 @@
                     <!-- Service 4: Photo Sets -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0045.jpg" alt="Baby photographic session" loading="lazy">
+                            <img src="images/IMG-20251202-WA0045.jpg" alt="Baby photographic session" loading="lazy" decoding="async" width="1213" height="834">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Sete Fotografike" data-en="Photographic Sets">Sete Fotografike</h3>
@@ -161,7 +215,7 @@
                     <!-- Service 5: Physiotherapy -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0041.jpg" alt="Baby physiotherapy session" loading="lazy">
+                            <img src="images/IMG-20251202-WA0041.jpg" alt="Baby physiotherapy session" loading="lazy" decoding="async" width="972" height="937">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Fizioterapi për Fëmijë dhe Të Rritur" data-en="Physiotherapy for Children and Adults">Fizioterapi për Fëmijë dhe Të Rritur</h3>
@@ -173,7 +227,7 @@
                     <!-- Service 6: Sensory Room -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0040.jpg" alt="Sensory room experience" loading="lazy">
+                            <img src="images/IMG-20251202-WA0040.jpg" alt="Sensory room experience" loading="lazy" decoding="async" width="1144" height="1127">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Sensory Room" data-en="Sensory Room">Sensory Room</h3>
@@ -185,7 +239,7 @@
                     <!-- Service 7: VIP Room -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0052.jpg" alt="VIP spa room" loading="lazy">
+                            <img src="images/IMG-20251202-WA0052.jpg" alt="VIP spa room" loading="lazy" decoding="async" width="1029" height="629">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Eksperienca Unike / VIP Room" data-en="Unique Experience / VIP Room">Eksperienca Unike / VIP Room</h3>
@@ -197,7 +251,7 @@
                     <!-- Service 8: Event Organization -->
                     <article class="service-card reveal">
                         <div class="service-image">
-                            <img src="images/IMG-20251202-WA0053.jpg" alt="Event decoration" loading="lazy">
+                            <img src="images/IMG-20251202-WA0053.jpg" alt="Event decoration" loading="lazy" decoding="async" width="1017" height="1067">
                         </div>
                         <div class="service-content">
                             <h3 class="service-title" data-sq="Organizim Eventesh" data-en="Event Organization">Organizim Eventesh</h3>
@@ -228,7 +282,7 @@
             <div class="container">
                 <div class="vision-grid">
                     <div class="vision-image reveal">
-                        <img src="images/IMG-20251202-WA0051.jpg" alt="Mother and baby bonding at spa" loading="lazy">
+                        <img src="images/IMG-20251202-WA0051.jpg" alt="Mother and baby bonding at spa" loading="lazy" decoding="async" width="812" height="536">
                     </div>
                     <div class="vision-content reveal">
                         <span class="section-label" data-sq="Vizioni Ynë" data-en="Our Vision">Vizioni Ynë</span>
@@ -292,22 +346,22 @@
                 </div>
                 <div class="gallery-grid reveal">
                     <div class="gallery-item gallery-item--large">
-                        <img src="images/IMG-20251202-WA0038.jpg" alt="Two babies enjoying hydrotherapy" loading="lazy">
+                        <img src="images/IMG-20251202-WA0038.jpg" alt="Two babies enjoying hydrotherapy" loading="lazy" decoding="async" width="1600" height="998">
                     </div>
                     <div class="gallery-item">
-                        <img src="images/IMG-20251202-WA0049.jpg" alt="Baby swimming" loading="lazy">
+                        <img src="images/IMG-20251202-WA0049.jpg" alt="Baby swimming" loading="lazy" decoding="async" width="718" height="511">
                     </div>
                     <div class="gallery-item">
-                        <img src="images/IMG-20251202-WA0042.jpg" alt="Baby foot massage" loading="lazy">
+                        <img src="images/IMG-20251202-WA0042.jpg" alt="Baby foot massage" loading="lazy" decoding="async" width="1400" height="708">
                     </div>
                     <div class="gallery-item">
-                        <img src="images/IMG-20251202-WA0043.jpg" alt="Parent-baby bonding" loading="lazy">
+                        <img src="images/IMG-20251202-WA0043.jpg" alt="Parent-baby bonding" loading="lazy" decoding="async" width="384" height="574">
                     </div>
                     <div class="gallery-item gallery-item--wide">
-                        <img src="images/IMG-20251202-WA0048.jpg" alt="Adult spa treatment" loading="lazy">
+                        <img src="images/IMG-20251202-WA0048.jpg" alt="Adult spa treatment" loading="lazy" decoding="async" width="822" height="535">
                     </div>
                     <div class="gallery-item">
-                        <img src="images/IMG-20251202-WA0050.jpg" alt="Spa products" loading="lazy">
+                        <img src="images/IMG-20251202-WA0050.jpg" alt="Spa products" loading="lazy" decoding="async" width="1235" height="698">
                     </div>
                 </div>
             </div>
